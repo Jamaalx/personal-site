@@ -27,11 +27,11 @@ const raleway = Raleway({
 });
 
 const siteDescription =
-  'Full-stack developer and founder building production SaaS platforms and AI-powered web apps with Next.js, Supabase, and OpenAI. 20+ shipped projects across hospitality, e-commerce, and the public sector.';
+  'Product builder and founder shipping production SaaS platforms and AI-powered web apps with Next.js, Supabase, and OpenAI. 20+ shipped projects across hospitality, e-commerce, and the public sector.';
 
 export const metadata: Metadata = {
   title: {
-    default: `${AUTHOR_NAME} — Full-Stack Developer & Founder of ZED-ZEN`,
+    default: `${AUTHOR_NAME} — Product Builder & Founder of ZED-ZEN`,
     template: `%s | ${AUTHOR_NAME}`,
   },
   description: siteDescription,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     'OpenAI API',
     'AI agents',
     'AI workflows',
-    'mobile app developer',
+    'mobile apps',
     'integrations',
     'Stripe',
     'ZED-ZEN',

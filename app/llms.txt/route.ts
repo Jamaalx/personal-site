@@ -8,7 +8,7 @@ export const dynamic = 'force-static';
 export function GET() {
   const body = `# ${AUTHOR_NAME}
 
-> ${AUTHOR_NAME} is a full-stack developer and the founder of ZED-ZEN (https://zed-zen.com), a Romanian studio that builds web apps, mobile apps, AI agents and integrations, mostly for hospitality (HoReCa), retail and the public sector. Stack: Next.js, Supabase, Flutter, TypeScript, AI-native workflows. This is his personal portfolio, in English.
+> ${AUTHOR_NAME} is a product builder and the founder of ZED-ZEN (https://zed-zen.com), a Romanian studio that builds web apps, mobile apps, AI agents and integrations, mostly for hospitality (HoReCa), retail and the public sector. Stack: Next.js, Supabase, Flutter, TypeScript, AI-native workflows. This is his personal portfolio, in English.
 
 ## Pages
 

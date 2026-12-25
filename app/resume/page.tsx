@@ -14,9 +14,9 @@ import testimonials from '@/data/testimonials';
 import { createPageMetadata } from '@/lib/metadata';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Resume — Full-Stack Developer & Founder',
+  title: 'Resume — Product Builder & Founder',
   description:
-    'Resume of Alex Mantello — full-stack developer, founder of ZED-ZEN, building production SaaS with Next.js, Supabase, OpenAI, and Stripe.',
+    'Resume of Alex Mantello — product builder, founder of ZED-ZEN, building production SaaS with Next.js, Supabase, OpenAI, and Stripe.',
   path: '/resume/',
 });
 

@@ -42,7 +42,7 @@ export default function PersonSchema() {
         '@type': 'ProfilePage',
         '@id': `${ENT.refs.alex.url}#profile`,
         url: ENT.refs.alex.url,
-        name: `${AUTHOR_NAME} — Full-Stack Developer & Founder of ZED-ZEN`,
+        name: `${AUTHOR_NAME} — Product Builder & Founder of ZED-ZEN`,
         isPartOf: { '@id': ENT.ids.alex_site },
         mainEntity: { '@id': ENT.ids.alex },
       },
