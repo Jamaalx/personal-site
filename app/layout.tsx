@@ -27,11 +27,11 @@ const raleway = Raleway({
 });
 
 const siteDescription =
-  'Product builder and founder shipping production SaaS platforms and AI-powered web apps with Next.js, Supabase, and OpenAI. 20+ shipped projects across hospitality, e-commerce, and the public sector.';
+  'Alex Mantello is the founder of ZED-ZEN and HoReCaOS, shipping production SaaS platforms and AI-powered web apps with Next.js, Supabase, and OpenAI. 20+ shipped projects across hospitality, e-commerce, and the public sector.';
 
 export const metadata: Metadata = {
   title: {
-    default: `${AUTHOR_NAME} — Product Builder & Founder of ZED-ZEN`,
+    default: `${AUTHOR_NAME} — Founder of ZED-ZEN & HoReCaOS`,
     template: `%s | ${AUTHOR_NAME}`,
   },
   description: siteDescription,
@@ -49,6 +49,7 @@ export const metadata: Metadata = {
     'integrations',
     'Stripe',
     'ZED-ZEN',
+    'HoReCaOS',
   ],
   authors: [{ name: AUTHOR_NAME }],
   creator: AUTHOR_NAME,

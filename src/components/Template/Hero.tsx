@@ -18,9 +18,13 @@ export default function Hero() {
           Product builder and founder of{' '}
           <a href="https://zed-zen.com" className="hero-highlight">
             ZED-ZEN
+          </a>{' '}
+          and{' '}
+          <a href="https://horecaos.org" className="hero-highlight">
+            HoReCaOS
           </a>
-          . I ship software for businesses that need it — web apps, mobile
-          apps, AI agents, integrations, internal tools.
+          . I ship software for businesses that need it — web apps, mobile apps,
+          AI agents, integrations, internal tools.
           <br />
           Next.js · Supabase · Flutter · AI workflows. 20+ projects in
           production.

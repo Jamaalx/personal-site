@@ -15,6 +15,7 @@ describe('sitemap', () => {
         `${SITE_URL}/resume/`,
         `${SITE_URL}/projects/`,
         `${SITE_URL}/services/`,
+        `${SITE_URL}/press/`,
         `${SITE_URL}/contact/`,
       ]),
     );

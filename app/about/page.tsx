@@ -9,7 +9,7 @@ import { createPageMetadata } from '@/lib/metadata';
 export const metadata: Metadata = createPageMetadata({
   title: 'About — Product Builder & ZED-ZEN Founder',
   description:
-    'About Alex Mantello — product builder and founder of ZED-ZEN, building SaaS and AI-powered web apps for hospitality and retail.',
+    'About Alex Mantello — founder of ZED-ZEN and HoReCaOS, building SaaS and AI-powered web apps for hospitality and retail.',
   path: '/about/',
 });
 

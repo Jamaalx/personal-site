@@ -1,5 +1,5 @@
 {
-  "_info": "GENERAT de seo-ops din entities/graph.yaml (versiunea din 2026-10-17); nu edita de mână. Refă cu: seo run entities alexandru gen=1 repo=<repo>. `defines` = nodurile definite DOAR aici; `refs` = ciotul {@type,@id,name,url} cu care orice pagină referă o entitate.",
+  "_info": "GENERAT de seo-ops din entities/graph.yaml (versiunea din 2026-12-25); nu edita de mână. Refă cu: seo run entities alexandru gen=1 repo=<repo>. `defines` = nodurile definite DOAR aici; `refs` = ciotul {@type,@id,name,url} cu care orice pagină referă o entitate.",
   "ids": {
     "alex": "https://alexandru.zed-zen.com/#person",
     "alex_site": "https://alexandru.zed-zen.com/#website",
@@ -79,6 +79,7 @@
   },
   "profiles": {
     "alex": [
+      "https://dev.to/jamaalx",
       "https://github.com/Jamaalx",
       "https://www.instagram.com/alex.mantello/",
       "https://www.linkedin.com/in/alex-mantello-2b166414a/"
@@ -96,7 +97,10 @@
         "url": "https://alexandru.zed-zen.com/",
         "image": "https://alexandru.zed-zen.com/images/me.jpg",
         "jobTitle": "CEO & Founder",
+        "alternateName": "Alexandru Lucian Mantello",
+        "description": "Founder of ZED-ZEN and HoReCaOS",
         "sameAs": [
+          "https://dev.to/jamaalx",
           "https://github.com/Jamaalx",
           "https://www.instagram.com/alex.mantello/",
           "https://www.linkedin.com/in/alex-mantello-2b166414a/"

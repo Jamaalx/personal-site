@@ -27,6 +27,10 @@ const routes: Route[] = [
     path: '/resume',
   },
   {
+    label: 'Press',
+    path: '/press',
+  },
+  {
     label: 'Contact',
     path: '/contact',
   },
